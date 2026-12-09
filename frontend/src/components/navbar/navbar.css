@@ -1,0 +1,14 @@
+.navbar {
+  width: 100%;
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.navbar__logo {
+  width: 60px;
+  height: auto;
+  padding: 5px;
+}

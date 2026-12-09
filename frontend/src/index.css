@@ -1,0 +1,26 @@
+:root {
+  --bg: #09090b; /* Page background */
+  --surface: #111114; /* Cards / panels / inputs */
+  --surface-2: #18181c; /* Elevated / hover / nested surfaces */
+  --border: #27272a; /* Default borders */
+  --border-strong: #3f3f46; /* Hover / focus borders */
+
+  --text: #fafafa; /* Primary text */
+  --muted: #a1a1aa; /* Secondary text */
+  --dim: #71717a; /* Labels / table headers / hints */
+
+  --accent: #e4e4e7; /* Active buttons / primary CTA fill */
+  --accent-fg: #09090b; /* Text on accent buttons */
+
+  --ok: #22c55e; /* Online / success */
+  --warn: #eab308; /* Sleeping / admin badge / warning */
+  --danger: #ef4444; /* Offline / destructive actions / errors */
+}
+html,
+body {
+  background-color: var(--bg);
+}
+* {
+  padding: 0;
+  margin: 0;
+}
