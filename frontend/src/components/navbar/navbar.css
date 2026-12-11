@@ -1,14 +1,113 @@
 .navbar {
+  position: fixed;
   width: 100%;
   background-color: var(--surface);
-  border: 2px solid var(--border);
+  border: 1px solid var(--border);
   border-top: 0;
   border-left: 0;
   border-right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
 }
 
 .navbar__logo {
   width: 60px;
   height: auto;
   padding: 5px;
+}
+
+.navbar__anchor {
+  padding: 0 10px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 1.09rem;
+  margin: 0 10px;
+}
+.navbar__anchor_div {
+  align-content: center;
+}
+.navbar__mobile_menu_button {
+  position: sticky;
+  display: none;
+  visibility: hidden;
+}
+
+.navbar__mobile_menu {
+  justify-content: center;
+  position: absolute;
+  display: none;
+  visibility: hidden;
+  flex-direction: column-reverse;
+  align-items: center;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--surface);
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.navbar__index_anchor {
+  background-color: var(--accent);
+  color: black;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 8px 10px;
+}
+
+.navbar__mobile_menu_line_1,
+.navbar__mobile_menu_line_2,
+.navbar__mobile_menu_line_3 {
+  transform-origin: center;
+  transform-box: fill-box;
+  translate: 0 0;
+  transition:
+    opacity 160ms linear,
+    rotate 200ms ease-in-out,
+    translate 220ms;
+}
+
+.navbar__mobile_menu_line_1.navbar__is_open {
+  rotate: 45deg;
+  translate: 0 6px;
+}
+
+.navbar__mobile_menu_line_2.navbar__is_open {
+  opacity: 0;
+}
+
+.navbar__mobile_menu_line_3.navbar__is_open {
+  translate: 0 -6px;
+  rotate: -45deg;
+}
+
+.navbar__mobile_menu--open {
+  display: flex;
+  visibility: visible;
+}
+
+@media (width <= 9999px) {
+  .navbar__mobile_menu_button {
+    display: inline;
+    visibility: visible;
+  }
+  .navbar__anchor_div {
+    display: none;
+  }
+  .navbar__anchor {
+    margin: 10px;
+  }
+  .navbar__index_anchor {
+    padding: 10px 10%;
+    margin: 5px;
+  }
+}
+
+@media (width >= 9999px) {
+  .navbar__mobile_menu {
+    display: none;
+    visibility: hidden;
+  }
 }
