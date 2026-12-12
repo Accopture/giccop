@@ -1,6 +1,7 @@
 import { Link, NavLink } from "react-router";
 import "./navbar.css";
 import { useState } from "react";
+import POGGERS from "../../assets/PepeLogos/POGGERS.svg";
 
 function Navbar() {
   const [isOpen, setOpen] = useState(false);
@@ -9,11 +10,7 @@ function Navbar() {
     <>
       <nav className="navbar">
         <Link to="/">
-          <img
-            src="../../src/assets/PepeLogos/monkaW.svg"
-            className="navbar__logo"
-            alt="Home Logo"
-          />
+          <img src={POGGERS} className="navbar__logo" alt="Home Logo" />
         </Link>
         <div className="navbar__anchor_div">
           <NavLink to="/edit" className="navbar__anchor">
